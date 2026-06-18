@@ -6,9 +6,24 @@ import { Reveal } from "@/components/reveal"
 
 const channels = [
   { name: "Spotify", handle: "@fa1t", href: "#", icon: Music2 },
-  { name: "YouTube", handle: "/fa1t", href: "#", icon: PlayCircle },
-  { name: "SoundCloud", handle: "/fa1t", href: "#", icon: Cloud },
-  { name: "Email", handle: "booking@fa1t.world", href: "mailto:booking@fa1t.world", icon: Mail },
+  {
+    name: "YouTube",
+    handle: "@fai1tx",
+    href: "https://www.youtube.com/@fai1tx-e7q?si=v67TTjnbZtNwQzzK",
+    icon: PlayCircle,
+  },
+  {
+    name: "SoundCloud",
+    handle: "/fa1t-25557093",
+    href: "https://soundcloud.com/fa1t-25557093?utm_source=clipboard&utm_medium=text&utm_campaign=social_sharing",
+    icon: Cloud,
+  },
+  {
+    name: "Email",
+    handle: "fa1t.zwerewich1@gmail.com",
+    href: "mailto:fa1t.zwerewich1@gmail.com",
+    icon: Mail,
+  },
 ]
 
 export function ContactSection() {
